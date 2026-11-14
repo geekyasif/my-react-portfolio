@@ -3,9 +3,9 @@
     "personal_details": {
         "first_name": "Mohammad",
         "last_name": "Asif",
-        "phone": 9161807416,
+        "phone": 91XXXXXXXX,
         "email": "mohdasif.dev@gmail.com",
-        "address": "United Kingdom",
+        "address": "India",
         "about_me": "Software Engineer specializing in full-stack development with expertise in modern web and mobile technologies. Currently building scalable applications at Pickwatch using Vue.js, Nuxt.js, and React Native. Experienced in developing production systems across healthcare and sports domains, with a focus on performance optimization, multi-tenant architectures, and real-time applications. Passionate about clean code, robust architecture, and delivering exceptional user experiences."
     },
     "academics": [
@@ -152,7 +152,7 @@
             "company": "Pickwatch",
             "employment_type": "Full Time",
             "duration": "May 2025 - Present",
-            "location": "England, United Kingdom",
+            "location": "Remote",
             "image_url": "",
             "responsibilities": [
                 "Developing and maintaining the Pickwatch web platform using Vue.js and Nuxt.js for sports analytics and predictions.",
@@ -165,39 +165,10 @@
                 "Nuxt.js",
                 "React Native",
                 "Node.js",
-                "Koa",
+                "Koa.js",
                 "PostgreSQL",
-                "Sentry",
-                "Microsoft Clarity",
-                "Firebase Crashlytics"
             ]
-        },
-        {
-            "id": 19,
-            "role": "Full Stack Developer",
-            "company": "Freelance Healthcare Projects",
-            "employment_type": "Contract",
-            "duration": "2024 - 2025",
-            "location": "Remote",
-            "image_url": "",
-            "responsibilities": [
-                "Architected production healthcare systems with multi-tenant architecture supporting multiple medical practices.",
-                "Integrated Razorpay payment gateway with webhooks for seamless transaction handling.",
-                "Developed automation workers for real-time emails and notifications, ensuring timely patient communication.",
-                "Implemented scheduled background jobs for recurring tasks like appointment reminders and report generation.",
-                "Built robust APIs using Node.js and PostgreSQL with emphasis on data security and HIPAA compliance."
-            ],
-            "skills": [
-                "React.js",
-                "Node.js",
-                "PostgreSQL",
-                "Razorpay",
-                "Multi-tenant Architecture",
-                "Background Jobs",
-                "Webhooks",
-                "Healthcare Domain"
-            ]
-        },
+        }
         {
             "id": 17,
             "role": "Jr. Full Stack Software Developer",
@@ -222,7 +193,7 @@
         },
         {
             "id": 16,
-            "role": "Full Stack Software Developer Intern",
+            "role": "Jr. Full Stack Software Developer",
             "company": "Leadmint Technologies Pvt. Ltd.",
             "employment_type": "Internship",
             "duration": "Sept 2023 - Dec 2023",
@@ -242,7 +213,7 @@
         },
         {
             "id": 14,
-            "role": "Software Developer",
+            "role": "Jr. Full Stack Software Developer",
             "company": "Arivani Technologies Pvt. Ltd.",
             "employment_type": "Full-time",
             "duration": "Jan 2022 - Jul 2022",
@@ -264,7 +235,7 @@
         },
         {
             "id": 15,
-            "role": "Web Development Intern",
+            "role": "Inter - Web Development",
             "company": "Vconstruct Home",
             "employment_type": "Internship",
             "duration": "Oct 2021 - Dec 2021",
