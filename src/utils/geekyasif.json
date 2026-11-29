@@ -3,7 +3,7 @@
     "personal_details": {
         "first_name": "Mohammad",
         "last_name": "Asif",
-        "phone": 91XXXXXXXX,
+        "phone": "+91 XXXXXXXXXX",
         "email": "mohdasif.dev@gmail.com",
         "address": "India",
         "about_me": "Software Engineer specializing in full-stack development with expertise in modern web and mobile technologies. Currently building scalable applications at Pickwatch using Vue.js, Nuxt.js, and React Native. Experienced in developing production systems across healthcare and sports domains, with a focus on performance optimization, multi-tenant architectures, and real-time applications. Passionate about clean code, robust architecture, and delivering exceptional user experiences."
@@ -166,9 +166,9 @@
                 "React Native",
                 "Node.js",
                 "Koa.js",
-                "PostgreSQL",
+                "PostgreSQL"
             ]
-        }
+        },
         {
             "id": 17,
             "role": "Jr. Full Stack Software Developer",
